@@ -1,0 +1,6 @@
+# Vidéos de référence et fichiers locaux
+assets/motion/*.mp4
+Thumbs.db
+.DS_Store
+.env
+.env.local
