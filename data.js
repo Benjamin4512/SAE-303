@@ -47,9 +47,9 @@ const jobs = {
       {
         title: 'Eau et irrigation', figure: '3 milliards de m³',
         keyword: 'irrigation',
-        // posters: [
-        //   { file: "Eau et irrigation.png", alt: 'Entre 2010 et 2020, plus de 90 % de l’eau prélevée pour l’agriculture en France métropolitaine servait à l’irrigation.' }
-        // ],
+         posters: [
+           { file: "Eau et irrigation.png", alt: 'Entre 2010 et 2020, plus de 90 % de l’eau prélevée pour l’agriculture en France métropolitaine servait à l’irrigation.' }
+         ],
         text: 'C’est le volume moyen d’eau douce prélevé chaque année pour les usages agricoles en France métropolitaine entre 2010 et 2020. Plus de 90 % de ces prélèvements servaient à l’irrigation.',
         // image: 'assets/img/affiche/agriculture/solution-eau.png',
         // alt: 'Une sonde mesure l’humidité du sol avant l’arrosage.',
@@ -59,9 +59,9 @@ const jobs = {
       {
         title: 'Engrais et aliments du bétail', figure: '50 à 60 %',
         keyword: 'Engrais',
-        // posters: [
-        //   { file: "Engrais et aliments du bétail.png", alt: 'En 2019, l’énergie indirecte, notamment celle liée aux engrais et aux aliments du bétail, représentait 50 à 60 % de l’énergie des exploitations.' }
-        // ],
+         posters: [
+           { file: "Engrais et aliments du bétail.png", alt: 'En 2019, l’énergie indirecte, notamment celle liée aux engrais et aux aliments du bétail, représentait 50 à 60 % de l’énergie des exploitations.' }
+         ],
         text: 'En 2019, l’énergie indirecte représentait cette part de l’énergie totale des exploitations. Elle comprend la fabrication et le transport des engrais, des aliments du bétail et des produits phytosanitaires.',
         // image: 'assets/img/affiche/agriculture/solution-achats.png',
         // alt: 'Les commandes d’engrais et d’aliments sont ajustées aux besoins des cultures et du troupeau.',
@@ -71,9 +71,9 @@ const jobs = {
       {
         title: 'Des pesticides dans les rivières', figure: 'Près de 1 sur 2',
         keyword: 'pesticides',
-        // posters: [
-        //   { file: "Des pesticides dans les rivières.png", alt: 'Entre 2018 et 2020, près d’une station de suivi sur deux en France a relevé un mélange de pesticides à risque pour la vie aquatique.' }
-        // ],
+         posters: [
+           { file: "Des pesticides dans les rivières.png", alt: 'Entre 2018 et 2020, près d’une station de suivi sur deux en France a relevé un mélange de pesticides à risque pour la vie aquatique.' }
+         ],
         text: 'Entre 2018 et 2020, dans près d’une station de suivi sur deux en France, le mélange de pesticides mesuré présentait un risque pour les organismes aquatiques.',
         // image: 'assets/img/affiche/agriculture/solution-cours-eau.png',
         // alt: 'Une bande enherbée sépare la parcelle cultivée du cours d’eau.',
@@ -83,9 +83,9 @@ const jobs = {
       {
         title: 'Les haies qui disparaissent', figure: 'Environ 70 %',
         keyword: 'haies',
-        // posters: [
-        //   { file: "Les haies qui disparaissent.png", alt: 'Depuis 1950, la longueur totale des haies en France a diminué d’environ 70 %.' }
-        // ],
+         posters: [
+           { file: "Les haies qui disparaissent.png", alt: 'Depuis 1950, la longueur totale des haies en France a diminué d’environ 70 %.' }
+         ],
         text: 'Depuis 1950, la France a perdu environ 70 % de la longueur de ses haies. Elles offrent un abri aux oiseaux, aux insectes et aux petits mammifères et relient leurs habitats.',
         // image: 'assets/img/affiche/agriculture/solution-haies.png',
         // alt: 'De nouvelles plantations relient les haies existantes entre les parcelles.',
@@ -146,9 +146,9 @@ const jobs = {
       {
         title: 'Transport et mobilité', figure: '60,3 %',
         keyword: 'Transport',
-        // posters: [
-        //   { file: "Transport et mobilité.png", alt: 'En 2017, 60,3 % des personnes travaillant à 5 km de chez elles déclaraient aller au travail en voiture chaque jour.' }
-        // ],
+         posters: [
+           { file: "Transport et mobilité.png", alt: 'En 2017, 60,3 % des personnes travaillant à 5 km de chez elles déclaraient aller au travail en voiture chaque jour.' }
+         ],
         text: 'En 2017, 60,3 % des personnes en emploi travaillant à 5 km de leur domicile déclaraient utiliser chaque jour la voiture pour se rendre au travail.',
         // image: 'assets/img/affiche/bureau/solution-covoiturage.png',
         // alt: 'Des collègues aux horaires compatibles partagent leur trajet en voiture.',
@@ -168,12 +168,12 @@ const jobs = {
         advice: 'Revoyez les listes de diffusion avec chaque équipe. Pour un document de travail, partagez un lien à accès contrôlé afin que les destinataires puissent consulter une seule version à jour.'
       },
       {
-        title: 'Télétravail et trajets', figure: '−39 %',
-        keyword: 'Télétravail',
-        // posters: [
-        //   { file: "Télétravail et trajets.png", alt: 'En 2020, la distance moyenne par déplacement passait de 9 à 5,5 km les jours de télétravail, soit une baisse de 39 %.' }
-        // ],
-        text: 'En 2020, la distance moyenne par déplacement passait de 9 à 5,5 km un jour télétravaillé. Le nombre moyen de déplacements quotidiens passait de 6 à 1,85, soit une baisse de 69 %.',
+        title: 'Equipements et impression', figure: '50%',
+        keyword: 'Equipements et impression',
+         posters: [
+           { file: "Equipements et impression.png", alt: 'Prolonger l’usage d’un ordinateur ou d’une tablette de 2 à 4 ans améliore son bilan environnemental de 50 %.' }
+         ],
+        text: '50% c’est l’évolution du bilan environnemental de votre ordinateur ou tablette si vous prolonger son usage de 2 à 4 ans plutot que le remplacer pour un neuf.',
         // image: 'assets/img/affiche/bureau/solution-teletravail.png',
         // alt: 'Un calendrier regroupe les réunions sur les jours de présence commune au bureau.',
         action: 'Coordonner les jours de présence',
@@ -258,11 +258,11 @@ const jobs = {
         advice: 'Prévoyez une zone dédiée au lavage des outils et à la collecte des eaux de béton. Définissez avec votre prestataire la filière de traitement avant le début des travaux.'
       },
       {
-        title: 'Des sols recouverts d’aménagements', figure: '35 %',
+        title: 'Des sols recouvert d’aménagement', figure: '35 %',
         keyword: 'sols',
-        // posters: [
-        //   { file: "Des sols recouverts d’aménagements.png", alt: 'En 2023, les aménagements résidentiels représentaient 35 % des sols imperméabilisés en France.' }
-        // ],
+         posters: [
+          { file: "Des sols recouvert d'aménagement.png", alt: 'En 2023, les aménagements résidentiels représentaient 35 % des sols imperméabilisés en France.' }
+         ],
         text: 'En 2023, les aménagements résidentiels représentaient 35 % des sols imperméabilisés en France. Un sol recouvert laisse moins de place à la végétation et absorbe moins d’eau de pluie.',
         // image: 'assets/img/affiche/btp/solution-sols.png',
         // alt: 'Des espaces en pleine terre et des revêtements perméables laissent la pluie pénétrer dans le sol.',
