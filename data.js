@@ -39,8 +39,8 @@ const jobs = {
           { file: 'Carburant et énergie directe.png', alt: 'Agriculture et pêche : 56,4 TWh d’énergie finale, dont 73 % de produits pétroliers.' }
         ],
         text: 'C’est l’énergie finale consommée en France par l’agriculture et la pêche en 2025. Les produits pétroliers en représentent 73 %. Le gazole non routier alimente notamment les tracteurs.',
-        // image: 'assets/img/affiche/agriculture/solution-tracteurs.png',
-        // alt: 'Un relevé compare les litres de carburant consommés par hectare pour chaque opération.',
+         image: 'assets/img/affiche/agriculture/solution-tracteurs.png',
+         alt: 'Un relevé compare les litres de carburant consommés par hectare pour chaque opération.',
         action: 'Suivre la consommation des tracteurs',
         advice: 'Relevez les litres de carburant consommés par hectare et par opération. Avec les conducteurs, repérez les passages qui peuvent être regroupés et planifiez l’entretien des engins.'
       },
@@ -51,8 +51,8 @@ const jobs = {
            { file: "Eau et irrigation.png", alt: 'Entre 2010 et 2020, plus de 90 % de l’eau prélevée pour l’agriculture en France métropolitaine servait à l’irrigation.' }
          ],
         text: 'C’est le volume moyen d’eau douce prélevé chaque année pour les usages agricoles en France métropolitaine entre 2010 et 2020. Plus de 90 % de ces prélèvements servaient à l’irrigation.',
-        // image: 'assets/img/affiche/agriculture/solution-eau.png',
-        // alt: 'Une sonde mesure l’humidité du sol avant l’arrosage.',
+         image: 'assets/img/affiche/agriculture/solution-eau.png',
+         alt: 'Une sonde mesure l’humidité du sol avant l’arrosage.',
         action: 'Ajuster l’irrigation à chaque parcelle',
         advice: 'Équipez une parcelle pilote de sondes d’humidité. Avant chaque arrosage, comparez les relevés aux besoins de la culture et aux pluies prévues. Suivez les mètres cubes utilisés.'
       },
@@ -63,8 +63,8 @@ const jobs = {
            { file: "Engrais et aliments du bétail.png", alt: 'En 2019, l’énergie indirecte, notamment celle liée aux engrais et aux aliments du bétail, représentait 50 à 60 % de l’énergie des exploitations.' }
          ],
         text: 'En 2019, l’énergie indirecte représentait cette part de l’énergie totale des exploitations. Elle comprend la fabrication et le transport des engrais, des aliments du bétail et des produits phytosanitaires.',
-        // image: 'assets/img/affiche/agriculture/solution-achats.png',
-        // alt: 'Les commandes d’engrais et d’aliments sont ajustées aux besoins des cultures et du troupeau.',
+         image: 'assets/img/affiche/agriculture/solution-achats.png',
+         alt: 'Les commandes d’engrais et d’aliments sont ajustées aux besoins des cultures et du troupeau.',
         action: 'Examiner les achats de l’exploitation',
         advice: 'Faites le point sur les commandes d’engrais et d’aliments avec votre équipe. Ajustez les apports aux analyses des sols et les rations aux besoins du troupeau, avec votre conseiller agricole.'
       },
@@ -72,11 +72,11 @@ const jobs = {
         title: 'Des pesticides dans les rivières', figure: 'Près de 1 sur 2',
         keyword: 'pesticides',
          posters: [
-           { file: "Des pesticides dans les rivières.png", alt: 'Entre 2018 et 2020, près d’une station de suivi sur deux en France a relevé un mélange de pesticides à risque pour la vie aquatique.' }
+           { file: "Des pesticides dans les rivières.png", alt: 'des stations de suivi en France entre 2018 et 2020, produisait un mélange de pesticides qui présentait un risque pour les organismes aquatiques' }
          ],
-        text: 'Entre 2018 et 2020, dans près d’une station de suivi sur deux en France, le mélange de pesticides mesuré présentait un risque pour les organismes aquatiques.',
-        // image: 'assets/img/affiche/agriculture/solution-cours-eau.png',
-        // alt: 'Une bande enherbée sépare la parcelle cultivée du cours d’eau.',
+        text: 'des stations de suivi en France entre 2018 et 2020, produisait un mélange de pesticides qui présentait un risque pour les organismes aquatiques',
+         image: 'assets/img/affiche/agriculture/solution-cours-eau.png',
+         alt: 'Une bande enherbée sépare la parcelle cultivée du cours d’eau.',
         action: 'Protéger les cours d’eau',
         advice: 'Repérez les parcelles qui bordent un cours d’eau. Prévoyez des bandes enherbées et étudiez avec votre conseiller les alternatives au traitement systématique.'
       },
@@ -87,8 +87,8 @@ const jobs = {
            { file: "Les haies qui disparaissent.png", alt: 'Depuis 1950, la longueur totale des haies en France a diminué d’environ 70 %.' }
          ],
         text: 'Depuis 1950, la France a perdu environ 70 % de la longueur de ses haies. Elles offrent un abri aux oiseaux, aux insectes et aux petits mammifères et relient leurs habitats.',
-        // image: 'assets/img/affiche/agriculture/solution-haies.png',
-        // alt: 'De nouvelles plantations relient les haies existantes entre les parcelles.',
+         image: 'assets/img/affiche/agriculture/solution-haies.png',
+         alt: 'De nouvelles plantations relient les haies existantes entre les parcelles.',
         action: 'Reconnecter les haies',
         advice: 'Cartographiez les haies de l’exploitation et les espaces qui les séparent. Programmez avec une association locale la plantation d’essences adaptées et prévoyez un budget pour leur entretien.'
       }
@@ -126,8 +126,8 @@ const jobs = {
           { file: 'Production et matières premières.png', alt: 'Une balance illustre les 588 kg de matières premières nécessaires à la fabrication d’un ordinateur de 2 kg.' }
         ],
         text: 'C’est la masse de matières premières mobilisées pour fabriquer un ordinateur de seulement 2 kg.',
-        // image: 'assets/img/affiche/bureau/solution-materiel.png',
-        // alt: 'Un ordinateur est réparé pour prolonger sa durée de vie.',
+         image: 'assets/img/affiche/bureau/solution-materiel.png',
+         alt: 'Un ordinateur est réparé pour prolonger sa durée de vie.',
         action: 'Prolonger la vie du matériel',
         advice: 'Avant chaque achat, vérifiez si un poste peut être réparé, amélioré ou réaffecté. Ajoutez la disponibilité des pièces et la durée de garantie aux critères de votre prochain marché.'
       },
@@ -138,8 +138,8 @@ const jobs = {
           { file: "Les dangers de l'informatique.png", alt: 'L’informatique représente en moyenne 21 % de la consommation électrique d’une entreprise de bureau.' }
          ],
         text: 'En moyenne, l’informatique représente 21 % de l’électricité consommée dans une entreprise de bureau.',
-        // image: 'assets/img/affiche/bureau/solution-extinction.png',
-        // alt: 'Les écrans se mettent en veille et les postes inutilisés sont éteints le soir.',
+         image: 'assets/img/affiche/bureau/solution-extinction.png',
+         alt: 'Les écrans se mettent en veille et les postes inutilisés sont éteints le soir.',
         action: 'Éteindre les postes inutilisés',
         advice: 'Avec le service informatique, configurez la mise en veille des écrans et identifiez les équipements qui peuvent être éteints le soir. Comparez les consommations nocturnes avant et après ce réglage.'
       },
@@ -150,8 +150,8 @@ const jobs = {
            { file: "Transport et mobilité.png", alt: 'En 2017, 60,3 % des personnes travaillant à 5 km de chez elles déclaraient aller au travail en voiture chaque jour.' }
          ],
         text: 'En 2017, 60,3 % des personnes en emploi travaillant à 5 km de leur domicile déclaraient utiliser chaque jour la voiture pour se rendre au travail.',
-        // image: 'assets/img/affiche/bureau/solution-covoiturage.png',
-        // alt: 'Des collègues aux horaires compatibles partagent leur trajet en voiture.',
+         image: 'assets/img/affiche/bureau/solution-covoiturage.png',
+         alt: 'Des collègues aux horaires compatibles partagent leur trajet en voiture.',
         action: 'Faciliter les trajets partagés',
         advice: 'Demandez à vos équipes quels trajets et horaires sont compatibles. Organisez une mise en relation volontaire pour le covoiturage et prévoyez un espace sécurisé pour les vélos.'
       },
@@ -162,8 +162,8 @@ const jobs = {
           { file: 'E-Mails et numérique.png', alt: 'Les 10 à 12 milliards de mails envoyés par heure dans le monde représentent environ 48 000 tonnes de CO₂.' }
         ],
         text: 'C’est le nombre estimé d’e-mails envoyés chaque heure dans le monde, pour une empreinte évaluée à 48 000 tonnes de CO₂ par heure.',
-        // image: 'assets/img/affiche/bureau/solution-emails.png',
-        // alt: 'Un lien partagé permet à toute l’équipe de consulter le même document.',
+         image: 'assets/img/affiche/bureau/solution-emails.png',
+         alt: 'Un lien partagé permet à toute l’équipe de consulter le même document.',
         action: 'Alléger les envois collectifs',
         advice: 'Revoyez les listes de diffusion avec chaque équipe. Pour un document de travail, partagez un lien à accès contrôlé afin que les destinataires puissent consulter une seule version à jour.'
       },
@@ -171,13 +171,13 @@ const jobs = {
         title: 'Equipements et impression', figure: '50%',
         keyword: 'Equipements et impression',
          posters: [
-           { file: "Equipements et impression.png", alt: 'Prolonger l’usage d’un ordinateur ou d’une tablette de 2 à 4 ans améliore son bilan environnemental de 50 %.' }
+          { file: "Equipements et impression.png", alt: 'Prolonger l’usage d’un ordinateur ou d’une tablette de 2 à 4 ans améliore son bilan environnemental de 50 %.' }
          ],
-        text: '50% c’est l’évolution du bilan environnemental de votre ordinateur ou tablette si vous prolonger son usage de 2 à 4 ans plutot que le remplacer pour un neuf.',
-        // image: 'assets/img/affiche/bureau/solution-teletravail.png',
-        // alt: 'Un calendrier regroupe les réunions sur les jours de présence commune au bureau.',
-        action: 'Coordonner les jours de présence',
-        advice: 'Regroupez les réunions en présentiel sur des journées communes. Vérifiez avec les salariés si cette organisation leur évite réellement des déplacements et ajustez le calendrier en conséquence.'
+        text: 'C’est l’évolution du bilan environnemental de votre ordinateur ou tablette si vous prolonger son usage de 2 à 4 ans plutot que le remplacer pour un neuf.',
+         image: 'assets/img/affiche/bureau/solution-equipements.png',
+         alt: 'Des ordinateurs sont réparés et conservés plus longtemps, tandis que les impressions sont limitées.',
+        action: ' Utiliser moins d’encre et limiter les impressions',
+        advice: 'Pour les documents, privilégiez le partage numérique, et n’imprimez que ce qui est nécessaire, en recto verso. Garamond est une bonne typographie pour l’impression,reduisant de 25 % votre consommation d’encre.'
       }
     ]
   },
@@ -215,8 +215,8 @@ const jobs = {
           { file: 'Déchets et énergie du chantier.png', alt: 'Le bâtiment produit 42 millions de tonnes de déchets par an.' }
         ],
         text: 'C’est la quantité de déchets produite chaque année par le bâtiment. En 2024, les éco-organismes en ont pris en charge 10,7 millions de tonnes. 29 000 tonnes ont été réemployées.',
-        // image: 'assets/img/affiche/btp/solution-tri.png',
-        // alt: 'Des bennes identifiées permettent de trier les déchets dès le début du chantier.',
+         image: 'assets/img/affiche/btp/solution-tri.png',
+         alt: 'Des bennes identifiées permettent de trier les déchets dès le début du chantier.',
         action: 'Préparer le tri avant le chantier',
         advice: 'Dès la préparation du chantier, attribuez un emplacement à chaque flux de déchets et désignez une personne pour suivre les enlèvements. Relevez aussi les consommations des engins.'
       },
@@ -228,8 +228,8 @@ const jobs = {
           { file: 'Rénovations.png', label: 'Rénovations', alt: 'Pour 74 % des rénovations de maisons individuelles étudiées, les émissions évitées compensent celles des travaux en moins de cinq ans.' }
         ],
         text: 'En 2025, l’usage des bâtiments représente 45 % de l’énergie finale consommée en France, soit 690 TWh. Dans 74 % des rénovations de maisons étudiées, les émissions évitées compensent celles des travaux en moins de cinq ans.',
-        // image: 'assets/img/affiche/btp/solution-suivi.png',
-        // alt: 'Après la première saison de chauffe, la consommation du bâtiment est comparée aux objectifs.',
+         image: 'assets/img/affiche/btp/solution-suivi.png',
+         alt: 'Après la première saison de chauffe, la consommation du bâtiment est comparée aux objectifs.',
         action: 'Suivre le bâtiment après livraison',
         advice: 'À la remise des clés, montrez aux occupants comment régler chauffage et ventilation. Prévoyez un bilan après la première saison de chauffe pour comparer les consommations aux objectifs.'
       },
@@ -240,20 +240,20 @@ const jobs = {
           { file: 'Matériaux et réemploi.png', alt: 'En France, 180 millions de tonnes de produits et matériaux du bâtiment ont été mis sur le marché en 2024.' }
         ],
         text: 'En France, environ 180 millions de tonnes de produits et matériaux du bâtiment ont été mis sur le marché en 2024.',
-        // image: 'assets/img/affiche/btp/solution-reemploi.png',
-        // alt: 'Les matériaux réutilisables sont inventoriés et stockés avant toute nouvelle commande.',
+         image: 'assets/img/affiche/btp/solution-reemploi.png',
+         alt: 'Les matériaux réutilisables sont inventoriés et stockés avant toute nouvelle commande.',
         action: 'Inventorier avant de commander',
         advice: 'Avant la dépose, identifiez les éléments réutilisables avec la maîtrise d’œuvre. Réservez une zone de stockage et vérifiez les possibilités de réemploi sur place avant de commander du neuf.'
       },
       {
         title: 'L’eau et le béton frais', figure: 'pH ≈ 12',
         keyword: 'béton frais',
-        // posters: [
-        //   { file: "L’eau et le béton frais.png", alt: 'Deux jours après le bétonnage, le pH mesuré dans l’eau au contact de la paroi atteignait environ 12.' }
-        // ],
+        posters: [
+           { file: "L'eau et le béton frais.png", alt: 'Deux jours après le bétonnage, le pH mesuré dans l’eau au contact de la paroi atteignait environ 12.' }
+         ],
         text: 'Deux jours après le bétonnage, l’eau au contact d’une paroi en béton atteignait un pH d’environ 12 dans la mesure rapportée. Un rejet aussi basique peut nuire à la faune aquatique.',
-        // image: 'assets/img/affiche/btp/solution-lavage.png',
-        // alt: 'Une zone de lavage dédiée permet de recueillir les eaux chargées en résidus de béton.',
+         image: 'assets/img/affiche/btp/solution-lavage.png',
+         alt: 'Une zone de lavage dédiée permet de recueillir les eaux chargées en résidus de béton.',
         action: 'Isoler les eaux de lavage',
         advice: 'Prévoyez une zone dédiée au lavage des outils et à la collecte des eaux de béton. Définissez avec votre prestataire la filière de traitement avant le début des travaux.'
       },
@@ -264,8 +264,8 @@ const jobs = {
           { file: "Des sols recouvert d'aménagement.png", alt: 'En 2023, les aménagements résidentiels représentaient 35 % des sols imperméabilisés en France.' }
          ],
         text: 'En 2023, les aménagements résidentiels représentaient 35 % des sols imperméabilisés en France. Un sol recouvert laisse moins de place à la végétation et absorbe moins d’eau de pluie.',
-        // image: 'assets/img/affiche/btp/solution-sols.png',
-        // alt: 'Des espaces en pleine terre et des revêtements perméables laissent la pluie pénétrer dans le sol.',
+         image: 'assets/img/affiche/btp/solution-sols.png',
+         alt: 'Des espaces en pleine terre et des revêtements perméables laissent la pluie pénétrer dans le sol.',
         action: 'Préserver les surfaces perméables',
         advice: 'Dès l’esquisse, chiffrez les surfaces de pleine terre. Étudiez avec l’équipe de conception où réduire les surfaces revêtues et où un sol perméable convient aux usages prévus.'
       }

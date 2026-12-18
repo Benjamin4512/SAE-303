@@ -534,7 +534,7 @@ function artwork(t,job,i,posters = []) {
     ).join('') + '</figcaption>' : '';
     return `<figure class="art posters" data-slot="${job}-${i+1}">${pictures}${choices}</figure>`;
   }
-  return '<figure class="art" data-slot="'+job+'-'+(i+1)+'">'+(t.image ? '<img src="'+t.image+'" alt="'+t.alt+'">' :
+  return '<figure class="art'+(t.image ? ' solution-art' : '')+'" data-slot="'+job+'-'+(i+1)+'">'+(t.image ? '<img src="'+t.image+'" alt="'+t.alt+'">' :
     '<svg aria-hidden="true" viewBox="0 0 42 42" fill="none" stroke="currentColor"><rect x="1" y="1" width="40" height="40" rx="10"/><circle cx="14" cy="14" r="5"/><path d="M7 40 22 22 Q25 18 29 22 L41 34"/></svg>')+'</figure>';
 }
 function detail(id,i) {
@@ -585,10 +585,13 @@ stage.addEventListener('click',e=>{
 // Un geste continu de molette ou de pavé tactile franchit un seul écran.
 let lastWheel = 0, distance = 0, latched = false;
 function canScroll(target, delta) {
-  const article = target.closest('article');
-  const box = article && article.scrollHeight > article.clientHeight + 1
-    ? article : target.closest('.pane, .sources-inner, .duo');
-  return box && (delta < 0 ? box.scrollTop>1 : box.scrollTop+box.clientHeight < box.scrollHeight-1);
+  if (!delta || !(target instanceof Element)) return false;
+  for (let box = target; box && box !== stage; box = box.parentElement) {
+    const overflow = getComputedStyle(box).overflowY;
+    if (!/^(auto|scroll)$/.test(overflow) || box.scrollHeight <= box.clientHeight + 1) continue;
+    if (delta < 0 ? box.scrollTop > 1 : box.scrollTop + box.clientHeight < box.scrollHeight - 1) return true;
+  }
+  return false;
 }
 function travel(dx,dy) {
   return Math.sign(Math.abs(dx)>Math.abs(dy) ? (axis(current)==='left'?-dx:dx) : dy);

@@ -180,8 +180,8 @@
     p.pop();
   }
 
-  const tints = { agriculture: '#CDFCC7', bureau: '#A0B6FF', btp: '#EAEAEA' };
-  const cards = { agriculture: '#7BD06C', bureau: '#6C8CD0', btp: '#929292' };
+  const tints = { agriculture: '#CDFCC7', bureau: '#A0B6FF', btp: '#FFE7D0' };
+  const cards = { agriculture: '#7BD06C', bureau: '#6C8CD0', btp: '#CC9867' };
 
   // Les trois parcours partagent la même rangée de sélecteurs.
   const columns = [-198, 0, 198];

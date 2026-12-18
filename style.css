@@ -120,7 +120,7 @@ noscript {
 [data-job=btp] {
     --bg: #F5D1AC;
     --ink: #202020;
-    --paper: #eaeaea
+    --paper: #ffe7d0
 }
 
 .scene,
@@ -368,6 +368,10 @@ header {
 .visual header {
     z-index: 1;
     pointer-events: none
+}
+
+.pane[data-job=btp] .visual header h1 {
+    color: #774747
 }
 
 .visual header.waiting {
@@ -791,6 +795,55 @@ header {
     object-fit: contain
 }
 
+/* Les affiches de solutions gardent leurs proportions et leur fond d'origine. */
+.duo .art.solution-art {
+    width: 46%;
+    aspect-ratio: auto;
+    background: transparent;
+    height: auto;
+    max-height: 82vh;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.solution-art img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 82vh;
+    object-fit: contain
+}
+
+.split .solution-art img {
+    max-height: 42vh
+}
+
+.split .art.solution-art {
+    width: 65%
+}
+
+/* Les scènes agricoles sont au format paysage. */
+.scene.action[data-job=agriculture] .duo:not(.fact) {
+    gap: 5%
+}
+
+.scene.action[data-job=agriculture] .duo .art.solution-art {
+    width: 57%;
+    max-height: 82vh
+}
+
+.scene.action[data-job=agriculture] .duo article {
+    width: 38%
+}
+
+@media (min-aspect-ratio: 5/4) and (min-width: 761px) {
+    .scene.action[data-job=agriculture] .solution-art:is([data-slot="agriculture-1"], [data-slot="agriculture-2"], [data-slot="agriculture-4"]) img {
+        transform: scale(1.12);
+        transform-origin: right center
+    }
+}
+
 .overline {
     margin-bottom: .5em
 }
@@ -944,6 +997,11 @@ header {
 
 @media (max-aspect-ratio: 5/4),
 (max-width:760px) and (orientation:portrait) {
+    .scene.action[data-job=agriculture] .duo .art.solution-art,
+    .scene.action[data-job=agriculture] .duo article {
+        width: 100%
+    }
+
     body {
         --u: min(1.48vw, 1.52vh)
     }
@@ -1219,6 +1277,15 @@ header {
 }
 
 @media (max-width:600px) and (orientation:portrait) {
+    .duo .art.solution-art {
+        width: 100%;
+        max-height: min(38vh, 82vw)
+    }
+
+    .solution-art img {
+        max-height: min(38vh, 82vw)
+    }
+
     .choice {
         width: min(109vw, 84vh)
     }
